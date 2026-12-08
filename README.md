@@ -3,7 +3,7 @@
 YojanaSetu is a full-stack web application designed to help users discover relevant Indian government schemes based on their personal profile, including age, income, and occupation.
 
 The platform simplifies scheme discovery by providing eligibility-based recommendations, match scores, scheme benefits, required documents, and official website links. It also integrates Groq AI to generate contextual explanations for scheme recommendations.
-
+![Demo](screenshot/demo.gif)
 ## Features
 
 - Eligibility-Based Recommendations: Matches users with relevant government schemes using profile information.
